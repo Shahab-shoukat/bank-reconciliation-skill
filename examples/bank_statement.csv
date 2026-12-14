@@ -1,0 +1,11 @@
+date,reference,description,amount
+2026-10-01,INV1001,FPS CR Harbour Foods,12000.00
+2026-10-03,INV1002,FPS CR Calder Retail,8500.00
+2026-10-05,PAY2001,BACS Alder Packaging,-4200.00
+2026-10-09,PAY2002,BACS Mersey Logistics,-3150.00
+2026-10-12,SAL1010,BACS Payroll,-15600.00
+2026-10-16,INV1003,FPS CR Fenwick Stores,6750.00
+2026-10-21,PAY2003,DD Tarn Utilities,-1320.50
+2026-10-30,PAY2005,BACS Quay Stationery,-256.40
+2026-10-31,BANKFEE,Monthly account charges,-45.00
+2026-10-31,INTEREST,Credit interest,12.30
